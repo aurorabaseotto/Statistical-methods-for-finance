@@ -1,6 +1,6 @@
 This repository contains a project on volatility modelling that I completed with 2 other students for the course Statistical Methods and Models for Finance.
 
-The project contributed 30% toward the final grade for the course and was graded 30/30. My final grade for the course, including the oral exam, was 29/30.
+The project contributed 30% toward the final grade for the course. My final grade, including the oral exam, was 29/30.
 
 In this project, we implemented the estimation of a GARCH(1,1) model with constant mean by maximum likelihood, deriving the gradient and the Hessian analytically and computing both ML and robust (QML) standard errors.
 
